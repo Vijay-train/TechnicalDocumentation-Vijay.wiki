@@ -8,3 +8,4 @@ Here is my documentation
 | col value | something | random
 
 ### Creating images
+![Sample image](https://github.com/Vijay-train/TechnicalDocumentation-Vijay/blob/main/WhatsApp%20Image%202021-11-01%20at%208.24.03%20AM.jpeg)
